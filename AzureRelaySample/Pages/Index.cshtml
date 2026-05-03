@@ -1,0 +1,22 @@
+﻿@page
+@model IndexModel
+@{
+    ViewData["Title"] = "Home page";
+}
+
+<div class="text-center">
+    <h1 class="display-4">Welcome</h1>
+    <p>Learn about <a href="https://learn.microsoft.com/aspnet/core">building Web apps with ASP.NET Core</a>.</p>
+</div>
+
+<form method="post" class="row g-3">
+    <div class="mb-3">
+        <textarea name="query" rows="3" class="form-control-lg w-100"
+                  placeholder="SELECT TOP 5 * FROM Sales.Customer"></textarea>
+    </div>
+    <div class="mb-3">
+        <button type="submit" class="btn btn-primary">Run via Azure Relay</button>
+    </div>
+</form>
+
+<pre>@Model.ResultJson</pre>

@@ -1,0 +1,22 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AzureRelaySample", "AzureRelaySample\AzureRelaySample.csproj", "{B116EBF8-608A-455A-84C0-1E7BAA9FA2BA}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AzureRelayListener", "AzureRelayListener\AzureRelayListener.csproj", "{A6393F6F-56E5-470E-BF53-AA13BEE360CE}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{B116EBF8-608A-455A-84C0-1E7BAA9FA2BA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B116EBF8-608A-455A-84C0-1E7BAA9FA2BA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B116EBF8-608A-455A-84C0-1E7BAA9FA2BA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B116EBF8-608A-455A-84C0-1E7BAA9FA2BA}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A6393F6F-56E5-470E-BF53-AA13BEE360CE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A6393F6F-56E5-470E-BF53-AA13BEE360CE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A6393F6F-56E5-470E-BF53-AA13BEE360CE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A6393F6F-56E5-470E-BF53-AA13BEE360CE}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
